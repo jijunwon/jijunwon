@@ -45,7 +45,7 @@
 
 ## 아키텍처
 
-<img src="./docs/images/TetrisArchitecture.png" alt="아키텍처" width="560" />
+<img src="./docs/images/TetrisArchitecture.png" alt="아키텍처" width="600" />
 
 ```
 Clients ──HTTPS:443──▶ Nginx ──proxy_pass:8080──▶ Spring Boot ──JDBC:3306──▶ MySQL
