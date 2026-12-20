@@ -6,7 +6,7 @@ Java와 Spring Boot로 API를 설계하고, 인증·배포·트래픽 제어까�
 백엔드에서 요청이 들어와 서버와 DB를 거쳐 응답이 돌아가는 흐름을 직접 구성해 보는 것을 중요하게 생각합니다.  
 상명대학교 휴먼AI공학전공입니다.
 
-- 📫 How to reach me: jijunwon02@gmail.com
+- 📫 How to reach me: [![Email](https://img.shields.io/badge/Email-jijunwon02%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:jijunwon02@gmail.com)
 - 🔭 I'm currently working on: [timesale-api](https://github.com/jijunwon/timesale-api)
 - 🌱 I'm currently learning: `PostgreSQL`, `Docker Compose`
 - 🔗 Tetris Live: <https://jijunwon-tetris.duckdns.org/>
