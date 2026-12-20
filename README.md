@@ -37,6 +37,7 @@ Java와 Spring Boot로 API를 설계하고, 인증·배포·트래픽 제어까�
 - [AI 상담 에이전트 소곤소곤](https://github.com/jijunwon/Counseling) — 졸업 프로젝트 마무리 (~ 2026.11)
   - 라이트/다크 테마, 대화 이름 변경·삭제 API
   - 삭제 시 권한 확인, 연결 데이터 일괄 정리, 트랜잭션 롤백, 테스트 7개
+  - 팀 저장소 [PR #46](https://github.com/gjm5032/CounselingProject/pull/46) — 대화 이름 변경·삭제 API
 - [타임세일 쇼핑몰 API](https://github.com/jijunwon/timesale-api) — 개인 프로젝트, 2026.12.15 ~
   - Spring Boot 4, PostgreSQL, Docker Compose, WSL
   - 기반 설정 완료, 상품 CRUD 진행 중
@@ -48,7 +49,3 @@ Java와 Spring Boot로 API를 설계하고, 인증·배포·트래픽 제어까�
 - [Tetris](https://github.com/jijunwon/Tetris) — 인증·랭킹 API, 캐시, Rate Limit, CI/CD
 - [Counseling](https://github.com/jijunwon/Counseling) — AI 상담 에이전트 소곤소곤
 - [timesale-api](https://github.com/jijunwon/timesale-api) — 타임세일 쇼핑몰 REST API (진행 중)
-
-### Contribution
-
-- [CounselingProject PR #46](https://github.com/gjm5032/CounselingProject/pull/46) — 대화 이름 변경·삭제 API
