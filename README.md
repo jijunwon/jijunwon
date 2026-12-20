@@ -40,7 +40,7 @@ Java와 Spring Boot로 API를 설계하고, 인증·배포·트래픽 제어까�
   - 팀 저장소 [PR #46](https://github.com/gjm5032/CounselingProject/pull/46) — 대화 이름 변경·삭제 API
 - [타임세일 쇼핑몰 API](https://github.com/jijunwon/timesale-api) — 개인 프로젝트, 2026.12.15 ~
   - Spring Boot 4, PostgreSQL, Docker Compose, WSL
-  - 기반 설정 완료, 상품 CRUD 진행 중
+  - 상품 CRUD 완료, 타임세일 엔티티·DTO 진행 중
 
 </details>
 
